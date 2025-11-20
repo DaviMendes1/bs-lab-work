@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 600;
+}
+
+section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-link {
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    opacity: 0.7;
+}
+
+#home {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../assets/images/Atalusmain.jpg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+#home h1 {
+    font-size: 3rem;
+}
+
+#services .col-md-4 {
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+#services .col-md-4:hover {
+    transform: translateY(-5px);
+}
+
+#about img {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#team img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+#carousel img {
+    height: 450px;
+    object-fit: cover;
+}
+
+.accordion-button {
+    font-size: 1.1rem;
+}
+
+#contact form input,
+#contact form textarea {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#contact form button {
+    padding: 10px 25px;
+    border-radius: 8px;
+}
